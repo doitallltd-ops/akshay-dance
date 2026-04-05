@@ -1,0 +1,7 @@
+{
+  "name": "Akshay Dance Academy",
+  "description": "A premier dance academy in Sion, Mumbai, offering Bollywood, Hip Hop, Classical, and Contemporary dance classes for all ages.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
